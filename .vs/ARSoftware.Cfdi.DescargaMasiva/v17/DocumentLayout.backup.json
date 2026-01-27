@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB6AE419-933B-4733-9A0D-B39A2DDC2CE7}|ManualDownload\\ManualDownload.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\manualdownload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB6AE419-933B-4733-9A0D-B39A2DDC2CE7}|ManualDownload\\ManualDownload.csproj|solutionrelative:manualdownload\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\samples\\consoledemo\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|solutionrelative:samples\\consoledemo\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\samples\\consoledemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|solutionrelative:samples\\consoledemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\samples\\consoledemo\\descompressfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|solutionrelative:samples\\consoledemo\\descompressfiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\samples\\consoledemo\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|solutionrelative:samples\\consoledemo\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\samples\\consoledemo\\consoledemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{19049095-0F11-491A-83A1-CE88A0071278}|samples\\ConsoleDemo\\ConsoleDemo.csproj|solutionrelative:samples\\consoledemo\\consoledemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\helpers\\soaprequesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\helpers\\soaprequesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\models\\descargaresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\models\\descargaresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\services\\solicitudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\services\\solicitudservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\models\\descargarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\models\\descargarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\services\\descargaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\services\\descargaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|c:\\users\\csi8007\\documents\\descargamasivasolution\\src\\arsoftware.cfdi.descargamasiva\\models\\solicitudrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02852069-FB8D-40B5-955A-C4BD5084D958}|src\\ARSoftware.Cfdi.DescargaMasiva\\ARSoftware.Cfdi.DescargaMasiva.csproj|solutionrelative:src\\arsoftware.cfdi.descargamasiva\\models\\solicitudrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\App.config",
+              "RelativeDocumentMoniker": "samples\\ConsoleDemo\\App.config",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\App.config",
+              "RelativeToolTip": "samples\\ConsoleDemo\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-31T18:54:28.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsoleDemo.csproj",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\ConsoleDemo.csproj",
+              "RelativeDocumentMoniker": "samples\\ConsoleDemo\\ConsoleDemo.csproj",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\ConsoleDemo.csproj",
+              "RelativeToolTip": "samples\\ConsoleDemo\\ConsoleDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-31T18:19:15.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-03-31T18:02:03.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DescompressFiles.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\DescompressFiles.cs",
+              "RelativeDocumentMoniker": "samples\\ConsoleDemo\\DescompressFiles.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\DescompressFiles.cs",
+              "RelativeToolTip": "samples\\ConsoleDemo\\DescompressFiles.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T14:20:13.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\ManualDownload\\Program.cs",
+              "RelativeDocumentMoniker": "ManualDownload\\Program.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\ManualDownload\\Program.cs",
+              "RelativeToolTip": "ManualDownload\\Program.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwHkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-06T14:16:50.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "samples\\ConsoleDemo\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\ConexionBD.cs",
+              "RelativeToolTip": "samples\\ConsoleDemo\\ConexionBD.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAkwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SoapRequestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Helpers\\SoapRequestHelper.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Helpers\\SoapRequestHelper.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Helpers\\SoapRequestHelper.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Helpers\\SoapRequestHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\Program.cs",
+              "RelativeDocumentMoniker": "samples\\ConsoleDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\samples\\ConsoleDemo\\Program.cs",
+              "RelativeToolTip": "samples\\ConsoleDemo\\Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAADcAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DescargaRequest.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaRequest.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaRequest.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaRequest.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DescargaResult.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaResult.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaResult.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaResult.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\DescargaResult.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SolicitudService.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\SolicitudService.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\SolicitudService.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\SolicitudService.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\SolicitudService.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwIUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DescargaService.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\DescargaService.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\DescargaService.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\DescargaService.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Services\\DescargaService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAjwFYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SolicitudRequest.cs",
+              "DocumentMoniker": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\SolicitudRequest.cs",
+              "RelativeDocumentMoniker": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\SolicitudRequest.cs",
+              "ToolTip": "C:\\Users\\CSI8007\\Documents\\descargaMasivaSolution\\src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\SolicitudRequest.cs",
+              "RelativeToolTip": "src\\ARSoftware.Cfdi.DescargaMasiva\\Models\\SolicitudRequest.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAwLQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T00:21:44.344Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 92,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 347,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 347,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

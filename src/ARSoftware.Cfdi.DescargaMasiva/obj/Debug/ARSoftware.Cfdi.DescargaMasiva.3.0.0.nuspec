@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ARSoftware.Cfdi.DescargaMasiva</id>
+    <version>3.0.0</version>
+    <authors>AR Software</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>AR_LOGO03.jpg</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/AndresRamos/ARSoftware.Cfdi.DescargaMasiva</projectUrl>
+    <description>Implementacion de clases y servicios para descargar los CFDI de forma masiva utilizando el web service del SAT.</description>
+    <releaseNotes>https://github.com/AndresRamos/ARSoftware.Cfdi.DescargaMasiva/releases</releaseNotes>
+    <copyright>Copyright © AR Software 2023</copyright>
+    <tags>SAT CFDI Descarga Masiva Web Service</tags>
+    <repository type="git" url="https://github.com/AndresRamos/ARSoftware.Cfdi.DescargaMasiva" />
+    <dependencies>
+      <group targetFramework="net6.0">
+        <dependency id="Ardalis.SmartEnum" version="2.1.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Http" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Cryptography.Xml" version="6.0.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net7.0">
+        <dependency id="Ardalis.SmartEnum" version="2.1.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Http" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Cryptography.Xml" version="6.0.1" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Ardalis.SmartEnum" version="2.1.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Http" version="6.0.0" exclude="Build,Analyzers" />
+        <dependency id="System.Security.Cryptography.Xml" version="6.0.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\README.md" target="\README.md" />
+    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\Images\AR_LOGO03.jpg" target="\AR_LOGO03.jpg" />
+  </files>
+</package>

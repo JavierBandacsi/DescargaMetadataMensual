@@ -1,0 +1,12 @@
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.deps.json
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.csproj.AssemblyReference.cache
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.AssemblyInfoInputs.cache
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.AssemblyInfo.cs
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.csproj.CoreCompileInputs.cache
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml
+C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\obj\Release\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb

@@ -1,0 +1,784 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ARSoftware.Cfdi.DescargaMasiva</name>
+    </assembly>
+    <members>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.DsPrefix">
+            <summary>
+                URL= http://www.w3.org/2000/09/xmldsig#
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.DsNamespaceUrl">
+            <summary>
+                URL= http://www.w3.org/2000/09/xmldsig#
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.S11Prefix">
+            <summary>
+                URL = http://schemas.xmlsoap.org/soap/envelope/
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.S11NamespaceUrl">
+            <summary>
+                URL = http://schemas.xmlsoap.org/soap/envelope/
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.S12Prefix">
+            <summary>
+                URL = http://www.w3.org/2003/05/soap-envelope
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.S12NamespaceUrl">
+            <summary>
+                URL = http://www.w3.org/2003/05/soap-envelope
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.WssePrefix">
+            <summary>
+                URL = http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.WsseNamespaceUrl">
+            <summary>
+                URL = http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.WsuPrefix">
+            <summary>
+                URL = http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.WsuNamespaceUrl">
+            <summary>
+                URL = "http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.XencPrefix">
+            <summary>
+                URL = http://www.w3.org/2001/04/xmlenc#
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.XencNamespaceUrl">
+            <summary>
+                URL = "http://www.w3.org/2001/04/xmlenc#"
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.DesPrefix">
+            <summary>
+                URL = http://DescargaMasivaTerceros.sat.gob.mx
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Constants.CfdiDescargaMasivaNamespaces.DesNamespaceUrl">
+            <summary>
+                URL = http://DescargaMasivaTerceros.sat.gob.mx
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud">
+            <summary>
+                Contiene el código de estado de la solicitud de descarga. Codigos recibidos desde la operación
+                VerificaSolicitudDescarga
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._5000">
+            <summary>
+                5000 = Solicitud recibida con éxito
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._5002">
+            <summary>
+                5002 = Se agotó las solicitudes de por vida
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._5003">
+            <summary>
+                5003 = Tope máximo
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._5004">
+            <summary>
+                5004 = No se encontró la información
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._5005">
+            <summary>
+                5005 = Solicitud duplicada
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstadoSolicitud._404">
+            <summary>
+                404 = Error no Controlado
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud">
+            <summary>
+                Código de estatus de la solicitud. Mensajes recibidos desde la operación SolicitaDescarga,
+                VerificaSolicitudDescarga y Descargar.
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._300">
+            <summary>
+                300 = Usuario No Válido
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._301">
+            <summary>
+                301 = XML Mal Formado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._302">
+            <summary>
+                302 = Sello Mal Formado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._303">
+            <summary>
+                303 = Sello no corresponde con RfcSolicitante
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._304">
+            <summary>
+                304 = Certificado Revocado o Caduco
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._305">
+            <summary>
+                305 = Certificado Inválido
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._404">
+            <summary>
+                404 = Error no Controlado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5000">
+            <summary>
+                5000 = Solicitud de descarga recibida con éxito
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5001">
+            <summary>
+                5001 = Tercero no autorizado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5002">
+            <summary>
+                5002 = Se han agotado las solicitudes de por vida
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5003">
+            <summary>
+                5003 = Se han agotado las solicitudes de por vida
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5004">
+            <summary>
+                5004 = No se encontró la información
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5005">
+            <summary>
+                5005 = Ya se tiene una solicitud registrada
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5006">
+            <summary>
+                5006 = Error interno en el proceso
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5007">
+            <summary>
+                5007 = No existe el paquete solicitado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.CodigoEstatusSolicitud._5008">
+            <summary>
+                5008 = Máximo de descargas permitidas
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoComprobante">
+            <summary>
+                Define el estado del comprobante. Valor utilizado en el atributo EstadoComprobante en la peticion de solicitud.
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoComprobante.Null">
+            <summary>
+                Null
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoComprobante.Cancelado">
+            <summary>
+                Cancelado = 0
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoComprobante.Vigente">
+            <summary>
+                Vigente = 1
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud">
+            <summary>
+                Estado de la solicitud de verificacion
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.Aceptada">
+            <summary>
+                1 = Aceptada
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.EnProceso">
+            <summary>
+                2 = EnProceso
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.Terminada">
+            <summary>
+                3 = Terminada
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.Error">
+            <summary>
+                4 = Error
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.Rechazada">
+            <summary>
+                5 = Rechazada
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.EstadoSolicitud.Vencida">
+            <summary>
+                6 = Vencida
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante">
+            <summary>
+                Define el tipo de comprobante. Valor utilizado en el atributo TipoComprobante de la peticion de solicitud.
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Null">
+            <summary>
+                Null = Null
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Ingreso">
+            <summary>
+                I = Ingreso
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Egreso">
+            <summary>
+                E = Egreso
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Traslado">
+            <summary>
+                T = Traslado
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Nomina">
+            <summary>
+                N = Nomina
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoComprobante.Pago">
+            <summary>
+                P = Pago
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoSolicitud">
+            <summary>
+                Define el tipo de descarga. Valor utilizado en el atributo TipoSolicitud de la peticion de solicitud.
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoSolicitud.Cfdi">
+            <summary>
+                0 = CFDI
+            </summary>
+        </member>
+        <member name="F:ARSoftware.Cfdi.DescargaMasiva.Enumerations.TipoSolicitud.Metadata">
+            <summary>
+                1 = Metadata
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Helpers.SignedXmlHelper.SignRequest(System.Xml.XmlElement,System.Security.Cryptography.X509Certificates.X509Certificate2)">
+            <summary>
+                This method is used to sign all requests like solicitud, verificacion and descarga.
+                For autenticacion use the other method
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Helpers.SignedXmlHelper.SignAuthenticationRequest(System.Xml.XmlElement,System.Security.Cryptography.X509Certificates.X509Certificate2,System.String,System.Xml.XmlElement)">
+            <summary>
+                This method is only used to sign the autenticacion service
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Helpers.SignedXmlHelper.SignedXmlWithId">
+            <summary>
+                Custom SignedXml class to be able to work with soap security Ids because the original implementation will not find
+                them.
+                This class is only used in the authenticacion service
+                Solution based on
+                https://stackoverflow.com/questions/35735341/malformed-reference-element and
+                https://stackoverflow.com/questions/5099156/malformed-reference-element-when-adding-a-reference-based-on-an-id-attribute-w
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IAutenticacionService">
+            <summary>
+                Servicio para mandar peticiones de autenticacion al web service de descarga masiva de CFDIs del SAT
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IAutenticacionService.GenerateSoapRequestEnvelopeXmlContent(ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest,System.Security.Cryptography.X509Certificates.X509Certificate2)">
+            <summary>
+                Genera el contenido para la peticion SOAP enviada al web service
+            </summary>
+            <param name="autenticacionRequest">Peticion</param>
+            <param name="certificate">Certificado del SAT (.pfx)</param>
+            <returns>El contenido para la peticion SOAP</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IAutenticacionService.SendSoapRequestAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="soapRequestContent">Contenido para la peticion SOAP generado por GenerateSoapRequestEnvelopeXmlContent</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns>El resultado de la peticion SOAP.</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IAutenticacionService.SendSoapRequestAsync(ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest,System.Security.Cryptography.X509Certificates.X509Certificate2,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="autenticacionRequest">Peicion</param>
+            <param name="certificate">Certificado SAT (.pfx)</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns>El resultado de la peticion.</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IAutenticacionService.GetSoapResponseResult(ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult)">
+            <summary>
+                Transforma el resultado de la peticion SOAP en un resultado con los valores asignados al tipo de peticion.
+            </summary>
+            <param name="soapRequestResult">Resultado SOAP</param>
+            <returns>Resultado de la peticion</returns>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IDescargaService">
+            <summary>
+                Servicio para mandar peticiones de verificacion al web service de descarga masiva de CFDIs del SAT
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IDescargaService.GenerateSoapRequestEnvelopeXmlContent(ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest,System.Security.Cryptography.X509Certificates.X509Certificate2)">
+            <summary>
+                Genera el contenido para la peticion SOAP enviada al web service
+            </summary>
+            <param name="descargaRequest">Peticion</param>
+            <param name="certificate">Certificado del SAT (.pfx)</param>
+            <returns>El contenido para la peticion SOAP</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IDescargaService.SendSoapRequestAsync(System.String,ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="soapRequestContent">Contenido para la peticion SOAP generado por GenerateSoapRequestEnvelopeXmlContent</param>
+            <param name="accessToken">Token de autorizacion que regresa la peticion de Autenticacion</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IDescargaService.SendSoapRequestAsync(ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest,System.Security.Cryptography.X509Certificates.X509Certificate2,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="descargaRequest">Peicion</param>
+            <param name="certificate">Certificado SAT (.pfx)</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns>El resultado de la peticion.</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IDescargaService.GetSoapResponseResult(ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult)">
+            <summary>
+                Transforma el resultado de la peticion SOAP en un resultado con los valores asignados al tipo de peticion.
+            </summary>
+            <param name="soapRequestResult">Resultado SOAP</param>
+            <returns>Resultado de la peticion</returns>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Interfaces.ISolicitudService">
+            <summary>
+                Servicio para mandar peticiones de solicitud al web service de descarga masiva de CFDIs del SAT
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.ISolicitudService.GenerateSoapRequestEnvelopeXmlContent(ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest,System.Security.Cryptography.X509Certificates.X509Certificate2)">
+            <summary>
+                Genera el contenido para la peticion SOAP enviada al web service
+            </summary>
+            <param name="solicitudRequest">Peticion</param>
+            <param name="certificate">Certificado del SAT (.pfx)</param>
+            <returns>El contenido para la peticion SOAP</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.ISolicitudService.SendSoapRequestAsync(System.String,ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="soapRequestContent">Contenido para la peticion SOAP generado por GenerateSoapRequestEnvelopeXmlContent</param>
+            <param name="accessToken">Token de autorizacion que regresa la peticion de Autenticacion</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns></returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.ISolicitudService.SendSoapRequestAsync(ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest,System.Security.Cryptography.X509Certificates.X509Certificate2,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="solicitudRequest">Peicion</param>
+            <param name="certificate">Certificado SAT (.pfx)</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns>El resultado de la peticion.</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.ISolicitudService.GetSoapResponseResult(ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult)">
+            <summary>
+                Transforma el resultado de la peticion SOAP en un resultado con los valores asignados al tipo de peticion.
+            </summary>
+            <param name="soapRequestResult">Resultado SOAP</param>
+            <returns>Resultado de la peticion</returns>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IVerificacionService">
+            <summary>
+                Servicio para mandar peticiones de verificacion al web service de descarga masiva de CFDIs del SAT
+            </summary>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IVerificacionService.GenerateSoapRequestEnvelopeXmlContent(ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest,System.Security.Cryptography.X509Certificates.X509Certificate2)">
+            <summary>
+                Genera el contenido para la peticion SOAP enviada al web service
+            </summary>
+            <param name="verificacionRequest">Peticion</param>
+            <param name="certificate">Certificado del SAT (.pfx)</param>
+            <returns>El contenido para la peticion SOAP</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IVerificacionService.SendSoapRequestAsync(System.String,ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="soapRequestContent">Contenido para la peticion SOAP generado por GenerateSoapRequestEnvelopeXmlContent</param>
+            <param name="accessToken">Token de autorizacion que regresa la peticion de Autenticacion</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IVerificacionService.SendSoapRequestAsync(ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest,System.Security.Cryptography.X509Certificates.X509Certificate2,System.Threading.CancellationToken)">
+            <summary>
+                Envia la peticion al web service de descarga masiva de CFDIs del SAT.
+            </summary>
+            <param name="verificacionRequest">Peicion</param>
+            <param name="certificate">Certificado SAT (.pfx)</param>
+            <param name="cancellationToken">Token de cancelacion</param>
+            <returns>El resultado de la peticion.</returns>
+        </member>
+        <member name="M:ARSoftware.Cfdi.DescargaMasiva.Interfaces.IVerificacionService.GetSoapResponseResult(ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult)">
+            <summary>
+                Transforma el resultado de la peticion SOAP en un resultado con los valores asignados al tipo de peticion.
+            </summary>
+            <param name="soapRequestResult">Resultado SOAP</param>
+            <returns>Resultado de la peticion</returns>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken">
+            <summary>
+                Token de autorizacion para autenticar peticiones con el web service de descarga masiva de CFDIs del SAT
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken.Value">
+            <summary>
+                Valor del Token tomado del resultado de la peticion de autenticacion
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken.DecodedValue">
+            <summary>
+                HttpUtility.UrlDecode(Token);
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AccessToken.HttpAuthorizationHeader">
+            <summary>
+                Token convertido en un HTTP header para Autorizacion. WRAP access_token="Token";
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest">
+            <summary>
+                Peticion de autenticacion.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest.TokenCreatedDateUtc">
+            <summary>
+                Fecha de cuando el token fue creado en formato UTC.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest.TokenExpiresDateUtc">
+            <summary>
+                Fecha de cuando el token expira en formato UTC.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionRequest.Uuid">
+            <summary>
+                UUID unico para asociar a la peticion.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionResult">
+            <summary>
+                Resultado de la peticion de autenticacion.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionResult.AccessToken">
+            <summary>
+                Token de autorizacion para autenticar peticiones con el web service.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionResult.HttpStatusCode">
+            <summary>
+                Codigo de estatus de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.AutenticacionResult.ResponseContent">
+            <summary>
+                Contenido del mensage de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest">
+            <summary>
+                Peticion de descarga.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest.PackageId">
+            <summary>
+                IdPaquete - Contiene el identificador del paquete que se desea descargar.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest.RequestingRfc">
+            <summary>
+                RfcSolicitante - Contiene el RFC del solicitante que genero la petición de solicitud de descarga masiva.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaRequest.AccessToken">
+            <summary>
+                Token de autorizacion.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult">
+            <summary>
+                Resultado de la peticion de descarga.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult.Package">
+            <summary>
+                Paquete - Representa el paquete que se desea descargar.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult.RequestStatusCode">
+            <summary>
+                CodEstatus - Código de estatus de la solicitud.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult.RequestStatusMessage">
+            <summary>
+                Mensaje - Pequeña descripción del código estatus.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult.HttpStatusCode">
+            <summary>
+                Codigo de estatus de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.DescargaResult.ResponseContent">
+            <summary>
+                Contenido del mensage de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult">
+            <summary>
+                Resultado de la peticion SOAP
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult.HttpStatusCode">
+            <summary>
+                Codigo de estatus de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SoapRequestResult.ResponseContent">
+            <summary>
+                Contenido del mensage de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest">
+            <summary>
+                Peticion de solicitud.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.StartDate">
+            <summary>
+                FechaInicial - Solo se buscarán CFDI, cuya fecha de emisión sea igual o mayor a la fecha inicial indicada en este
+                parámetro
+                Parámetro obligatorio. Este parámetro no debe declararse en caso de realizar una consulta por el folio fiscal
+                (UUID).
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.EndDate">
+            <summary>
+                Solo se buscarán CFDI, cuya fecha de emisión sea igual o menor a la fecha final indicada en este parámetro
+                Parámetro obligatorio. Este parámetro no debe declararse en caso de realizar una consulta por el folio fiscal
+                (UUID).
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.RequestType">
+            <summary>
+                TipoSolicitud - Define el tipo de descarga: [Metadata, CFDI]
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.SenderRfc">
+            <summary>
+                RfcEmisor - Contiene el RFC del emisor del cual se quiere consultar los CFDI.
+                Parámetro obligatorio. Este parámetro no debe declararse en caso de realizar una consulta por el folio fiscal
+                (UUID).
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.RecipientsRfcs">
+            <summary>
+                RfcReceptores - Contiene el/los RFCs receptores de los cuales se quiere consultar los CFDIs
+                Importante: El campo RfcReceptor, únicamente permite la captura de 5 registros como máximo.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.RequestingRfc">
+            <summary>
+                RfcSolicitante - Contiene el RFC del que está realizando la solicitud de descarga.
+                Parámetro obligatorio. Este parámetro no debe declararse en caso de realizar una consulta por el folio fiscal
+                (UUID). Adicionalmente debe corresponder al parámetro RfcEmisor
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.AccessToken">
+            <summary>
+                Token de autorizacion.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.DocumentType">
+            <summary>
+                TipoComprobante - Define el tipo de comprobante: [Null, I = Ingreso, E = Egreso, T= Traslado, N = Nomina, P = Pago]
+                *Null es el valor predeterminado y en caso de no declararse, se obtendrán todos los comprobantes sin importar el
+                tipo comprobante.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.DocumentStatus">
+            <summary>
+                EstadoComprobante - Define el estado del comprobante: [Null, 0 = Cancelado, 1 = Vigente]
+                * Null es el valor predeterminado y en caso de no declararse, se obtendrán todos los comprobantes sin importar el
+                estado de los mismos.
+                Consideraciones:
+                • Para efectos de la información de la metadata, el listado incluirá los comprobantes vigentes y cancelados
+                • En el caso para la descarga de XML, solo incluirán los CFDI vigentes.Por lo que, el servicio no descargará XML
+                cancelados.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.ThirdPartyRfc">
+            <summary>
+                RfcACuentaTerceros - Contiene el RFC del a cuenta a tercero del cual se quiere consultar los CFDIs
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.Complement">
+            <summary>
+                Complemento - Define el complemento de CFDI a descargar:
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudRequest.Uuid">
+            <summary>
+                UUID - Folio Fiscal con formato: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+                Parámetro obligatorio. En caso de utilizarse este parámetro no deben declararse los siguientes criterios de
+                búsqueda: FechaInicial, FechaFinal, RfcEmisor y RfcSolicitante.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult">
+            <summary>
+                Resultado de la peticion de solicitud.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult.RequestId">
+            <summary>
+                IdSolicitud - Contiene el resultado de la petición con el código de respuesta y los UUID de los CFDIs de los cuales
+                se solicitó la descarga, pero se encuentran en espera de una confirmación por parte del receptor.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult.RequestStatusCode">
+            <summary>
+                CodEstatus - Código de estatus de la solicitud.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult.RequestStatusMessage">
+            <summary>
+                Mensaje - Pequeña descripción del código estatus.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult.HttpStatusCode">
+            <summary>
+                Codigo de estatus de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.SolicitudResult.ResponseContent">
+            <summary>
+                Contenido del mensage de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest">
+            <summary>
+                Peticion de verificacion.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest.RequestId">
+            <summary>
+                IdSolicitud - Contiene el Identificador de la solicitud que se pretende consultar.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest.RequestingRfc">
+            <summary>
+                RfcSolicitante - Contiene el RFC del solicitante que genero la petición de solicitud de descarga masiva.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionRequest.AccessToken">
+            <summary>
+                Token de autorizacion.
+            </summary>
+        </member>
+        <member name="T:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult">
+            <summary>
+                Resultado de la peticion de verificacion.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.PackageIds">
+            <summary>
+                IdsPaquetes - Contiene los identificadores de los paquetes que componen la solicitud de descarga masiva. Solo se
+                devuelve cuando la solicitud posee un estatus de finalizado.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.DownloadRequestStatusNumber">
+            <summary>
+                EstadoSolicitud - Contiene el número correspondiente al estado de la solicitud de descarga, Estados de la
+                solicitud: [Aceptada=1, EnProceso=2, Terminada=3, Error=4, Rechazada=5, Vencida=6]
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.DownloadRequestStatusCode">
+            <summary>
+                CodigoEstadoSolicitud - Contiene el código de estado de la solicitud de descarga, los cuales pueden ser
+                5000,5002,5003,5004 o 5005 para más información revisar la tabla “Códigos Solicitud Descarga Masiva”.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.NumberOfCfdis">
+            <summary>
+                NumeroCFDIs - Número de CFDIs que conforman la solicitud de descarga consultada.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.RequestStatusCode">
+            <summary>
+                CodEstatus - Código de estatus de la petición de verificación.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.RequestStatusMessage">
+            <summary>
+                Mensaje- Pequeña descripción del código estatus correspondiente a la petición de verificación.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.HttpStatusCode">
+            <summary>
+                Codigo de estatus de la respuesta HTTP.
+            </summary>
+        </member>
+        <member name="P:ARSoftware.Cfdi.DescargaMasiva.Models.VerificacionResult.ResponseContent">
+            <summary>
+                Contenido del mensage de la respuesta HTTP.
+            </summary>
+        </member>
+    </members>
+</doc>
