@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = ARSoftware.Cfdi.DescargaMasiva
-build_property.ProjectDir = C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\
+build_property.ProjectDir = C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

@@ -33,8 +33,8 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.pdb" />
   </files>
 </package>

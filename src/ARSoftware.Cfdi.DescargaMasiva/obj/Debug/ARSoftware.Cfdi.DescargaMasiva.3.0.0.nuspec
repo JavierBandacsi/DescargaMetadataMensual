@@ -33,13 +33,13 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\README.md" target="\README.md" />
-    <file src="C:\Users\javie\Downloads\DescargaMetadata\descargaMasivaSolution\src\ARSoftware.Cfdi.DescargaMasiva\Images\AR_LOGO03.jpg" target="\AR_LOGO03.jpg" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net6.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\net7.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.dll" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\bin\Debug\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" target="lib\netstandard2.0\ARSoftware.Cfdi.DescargaMasiva.xml" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\README.md" target="\README.md" />
+    <file src="C:\Users\sopor\Documents\Descarga Masiva General\DescargaMetadataMensual-main\DescargaMetadataMensual-main\src\ARSoftware.Cfdi.DescargaMasiva\Images\AR_LOGO03.jpg" target="\AR_LOGO03.jpg" />
   </files>
 </package>

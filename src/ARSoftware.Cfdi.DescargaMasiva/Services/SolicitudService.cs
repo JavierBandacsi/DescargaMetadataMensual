@@ -58,7 +58,7 @@ namespace ARSoftware.Cfdi.DescargaMasiva.Services
 
             // [E] EstadoComprobante 
             // CORRECCIÓN: Usamos "Vigente" textualmente.
-            solicitudElement.SetAttribute("EstadoComprobante", "Vigente");
+            solicitudElement.SetAttribute("EstadoComprobante", "Cancelado");
 
             // [F] FechaFinal
             if (!solicitudRequest.HasUuid)
