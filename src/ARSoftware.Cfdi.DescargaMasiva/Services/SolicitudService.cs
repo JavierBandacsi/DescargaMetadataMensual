@@ -74,8 +74,8 @@ namespace ARSoftware.Cfdi.DescargaMasiva.Services
                 solicitudElement.SetAttribute("Complemento", solicitudRequest.Complement);
 
             // [E] EstadoComprobante 
-            // Intentamos con "Cancelado" explícitamente como pide el usuario y la documentación estándar (no "0")
-            solicitudElement.SetAttribute("EstadoComprobante", "Cancelado");
+            // 1 = Vigente, 0 = Cancelado
+            solicitudElement.SetAttribute("EstadoComprobante", "1");
 
             // [F] FechaFinal
             if (!solicitudRequest.HasUuid)

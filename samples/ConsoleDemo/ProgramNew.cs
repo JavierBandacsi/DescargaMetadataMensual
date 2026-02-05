@@ -265,13 +265,12 @@ namespace ConsoleDemo
                                     string estatus = datos[10];
 
                                     // --- FILTRO LOCAL POR SI EL SAT IGNORA EL FILTRO ---
-                                    // EstadoComprobante="0" (Cancelado)
-                                    // Checamos si el estatus en el TXT es efectivamente Cancelado ("0")
-                                    bool esCancelado = estatus == "0" || estatus.Equals("Cancelado", StringComparison.OrdinalIgnoreCase);
+                                    // EstadoComprobante="1" (Vigente)
+                                    // Checamos si el estatus en el TXT es efectivamente Vigente ("1")
+                                    bool esVigente = estatus == "1" || estatus.Equals("Vigente", StringComparison.OrdinalIgnoreCase);
                                     
-                                    // Si estamos forzando cancelación, descartar vigentes
-                                    // NOTA: Como el usuario pidió "cancelados emitidos", hacemos el filtrado estricto aquí.
-                                    if (!esCancelado) 
+                                    // Si estamos forzando vigentes, descartar cancelados
+                                    if (!esVigente) 
                                     {
                                         continue; 
                                     }
